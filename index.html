@@ -1,0 +1,1006 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RAI DAIRY FARM | Fresh Dairy Products</title>
+
+<meta name="description" content="RAI DAIRY FARM, established in 2016. Fresh cow milk, buffalo milk, pure desi ghee, fresh paneer and curd in Azamgarh, Uttar Pradesh.">
+
+<style>
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8fff9;
+    color: #26332a;
+}
+
+:root {
+    --green: #14532d;
+    --light-green: #22a653;
+    --dark: #092e19;
+    --white: #ffffff;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 38px;
+    color: var(--green);
+    margin-bottom: 15px;
+}
+
+.subheading {
+    text-align: center;
+    color: #647568;
+    margin-bottom: 45px;
+}
+
+/* HEADER */
+
+header {
+    background: var(--dark);
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #86efac;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #86efac;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    background:
+    linear-gradient(110deg, rgba(5,40,19,.95), rgba(5,40,19,.45)),
+    linear-gradient(135deg, #14532d, #22a653);
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.badge {
+    display: inline-block;
+    background: #dcfce7;
+    color: #14532d;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #86efac;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #16a34a;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background: #166534;
+    transform: translateY(-3px);
+}
+
+.btn-white {
+    background: white;
+    color: var(--green);
+    margin-left: 10px;
+}
+
+.btn-white:hover {
+    background: #dcfce7;
+}
+
+/* TRUST BAR */
+
+.trust {
+    background: white;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 30px 8%;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.trust div {
+    font-weight: bold;
+    color: var(--green);
+    font-size: 17px;
+}
+
+/* ABOUT */
+
+.about-container {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.9;
+    font-size: 18px;
+}
+
+.about-box {
+    background: #ecfdf3;
+    padding: 35px;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+.owner {
+    color: var(--green);
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* PRODUCTS */
+
+.products {
+    background: #ecfdf3;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 35px 22px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+.product-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 23px;
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #647568;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #16a34a;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* WHY CHOOSE US */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.feature {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.feature .icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature h3 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.feature p {
+    line-height: 1.7;
+    color: #647568;
+}
+
+/* DELIVERY */
+
+.delivery {
+    background: linear-gradient(120deg, #14532d, #22a653);
+    color: white;
+    text-align: center;
+}
+
+.delivery .heading {
+    color: white;
+}
+
+.delivery p {
+    font-size: 18px;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+}
+
+.delivery-highlight {
+    background: white;
+    color: var(--green);
+    display: inline-block;
+    padding: 20px 35px;
+    border-radius: 15px;
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* PAYMENT */
+
+.payment {
+    text-align: center;
+}
+
+.payment-box {
+    background: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.payment-box p {
+    line-height: 2.2;
+    font-size: 18px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #ecfdf3;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.contact-box {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.contact-box .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contact-box h3 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.contact-box p {
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.contact-box a {
+    color: #16833c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* LOCATION */
+
+.location {
+    text-align: center;
+}
+
+.location p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 45px 8%;
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    line-height: 2;
+    color: #d1fae5;
+}
+
+.footer-bottom {
+    border-top: 1px solid #42634d;
+    margin-top: 25px;
+    padding-top: 20px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #25D366;
+    color: white;
+    padding: 16px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 2000;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .heading {
+        font-size: 29px;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+
+    .btn-white {
+        margin: 15px 0 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        🐄 RAI <span>DAIRY FARM</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="badge">
+            🌿 Serving Since 2016
+        </div>
+
+        <h1>
+            Bringing Farm Freshness
+            <span>To Your Home!</span>
+        </h1>
+
+        <p>
+            Welcome to RAI DAIRY FARM!
+            Your trusted destination for fresh milk,
+            desi ghee, paneer and curd.
+            Quality products and convenient home delivery
+            in and around Azamgarh.
+        </p>
+
+        <a href="#products" class="btn">
+            Explore Products →
+        </a>
+
+        <a href="#contact" class="btn btn-white">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- TRUST -->
+
+<div class="trust">
+
+    <div>🌿 Serving Since 2016</div>
+    <div>🥛 Fresh Dairy Products</div>
+    <div>🚚 Home Delivery</div>
+    <div>🤝 Customer Satisfaction</div>
+
+</div>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="heading">About Our Farm</h2>
+
+    <p class="subheading">
+        Get to know RAI DAIRY FARM
+    </p>
+
+    <div class="about-container">
+
+        <div class="about-box">
+
+            <p>
+                RAI DAIRY FARM was established in 2016
+                with the aim of bringing fresh and quality
+                dairy products to people's homes.
+
+                We offer cow milk, buffalo milk, desi ghee,
+                fresh paneer and curd at reasonable prices.
+
+                Our focus is on quality, customer trust
+                and convenient service.
+
+                From our farm to your family,
+                we believe every customer deserves
+                a fresh and satisfying experience.
+            </p>
+
+            <div class="owner">
+                Owner: Mr. Ranjeet Rai
+                <br>
+                Established: 2016
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+    <h2 class="heading">Our Dairy Products</h2>
+
+    <p class="subheading">
+        Freshness and quality for your everyday needs
+    </p>
+
+    <div class="product-container">
+
+
+        <div class="card">
+
+            <div class="product-icon">🥛</div>
+
+            <h3>Cow Milk</h3>
+
+            <p>Fresh Cow Milk</p>
+
+            <div class="price">₹50 / Litre</div>
+
+            <button class="btn" onclick="order('Cow Milk', '₹50/Litre')">
+                Order Now
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="product-icon">🥛</div>
+
+            <h3>Buffalo Milk</h3>
+
+            <p>Fresh Buffalo Milk</p>
+
+            <div class="price">₹65 / Litre</div>
+
+            <button class="btn" onclick="order('Buffalo Milk', '₹65/Litre')">
+                Order Now
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="product-icon">🧈</div>
+
+            <h3>Desi Ghee</h3>
+
+            <p>Pure Desi Ghee</p>
+
+            <div class="price">₹1000 / Kg</div>
+
+            <button class="btn" onclick="order('Desi Ghee', '₹1000/Kg')">
+                Order Now
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="product-icon">🧀</div>
+
+            <h3>Fresh Paneer</h3>
+
+            <p>Fresh Paneer</p>
+
+            <div class="price">₹300 / Kg</div>
+
+            <button class="btn" onclick="order('Fresh Paneer', '₹300/Kg')">
+                Order Now
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="product-icon">🥣</div>
+
+            <h3>Fresh Curd</h3>
+
+            <p>Fresh Dahi</p>
+
+            <div class="price">₹100 / Kg</div>
+
+            <button class="btn" onclick="order('Fresh Curd', '₹100/Kg')">
+                Order Now
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+
+<section id="why">
+
+    <h2 class="heading">Why Choose Us?</h2>
+
+    <p class="subheading">
+        Your trust is our biggest priority
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <div class="icon">🌱</div>
+            <h3>Farm Freshness</h3>
+            <p>
+                Dairy products with a focus on freshness
+                and quality.
+            </p>
+        </div>
+
+        <div class="feature">
+            <div class="icon">🤝</div>
+            <h3>Customer Trust</h3>
+            <p>
+                Building long-term relationships
+                through reliable service.
+            </p>
+        </div>
+
+        <div class="feature">
+            <div class="icon">🚚</div>
+            <h3>Home Delivery</h3>
+            <p>
+                Convenient delivery service
+                in nearby areas.
+            </p>
+        </div>
+
+        <div class="feature">
+            <div class="icon">💚</div>
+            <h3>Reasonable Prices</h3>
+            <p>
+                Quality dairy products at
+                transparent prices.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DELIVERY -->
+
+<section class="delivery" id="delivery">
+
+    <h2 class="heading">Home Delivery Available!</h2>
+
+    <p>
+        We provide home delivery within approximately
+        15 KM of our farm in Rajepur, Bheera, Azamgarh.
+
+        Bulk orders of 10 KG or more, or orders worth
+        ₹5,000 or more, qualify for free delivery,
+        subject to delivery-area confirmation.
+
+        For smaller orders, delivery charges may apply
+        depending on distance.
+    </p>
+
+    <div class="delivery-highlight">
+
+        🎉 FREE DELIVERY ON ELIGIBLE BULK ORDERS!
+
+    </div>
+
+    <br><br>
+
+    <a href="#contact" class="btn" style="background:white;color:#14532d;">
+        Contact For Delivery
+    </a>
+
+</section>
+
+
+<!-- PAYMENT -->
+
+<section class="payment">
+
+    <h2 class="heading">Payment Methods</h2>
+
+    <p class="subheading">
+        Easy and convenient payment options
+    </p>
+
+    <div class="payment-box">
+
+        <p>💵 Cash Payment Available</p>
+
+        <p>📱 UPI Payment Available</p>
+
+        <p>🟢 Google Pay Available</p>
+
+        <p>🟣 PhonePe Available</p>
+
+    </div>
+
+</section>
+
+
+<!-- BUSINESS HOURS -->
+
+<section style="background:#ecfdf3;text-align:center;">
+
+    <h2 class="heading">Business Hours</h2>
+
+    <p style="font-size:20px;line-height:2;">
+        🕖 Opening Time: 7:00 AM
+        <br>
+        🕗 Closing Time: 8:00 PM
+        <br>
+        📅 Monday to Sunday
+    </p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="heading">Get In Touch</h2>
+
+    <p class="subheading">
+        We are always happy to hear from you!
+    </p>
+
+    <div class="contact-container">
+
+
+        <div class="contact-box">
+
+            <div class="icon">📞</div>
+
+            <h3>Call Us</h3>
+
+            <p>
+                <a href="tel:9936910142">
+                    9936910142
+                </a>
+            </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="icon">💬</div>
+
+            <h3>WhatsApp</h3>
+
+            <p>
+                <a href="https://wa.me/919936910142" target="_blank">
+                    Chat With Us
+                </a>
+            </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="icon">📧</div>
+
+            <h3>Email</h3>
+
+            <p>
+                <a href="mailto:amitrai8613@gmail.com">
+                    amitrai8613@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="icon">📍</div>
+
+            <h3>Our Address</h3>
+
+            <p>
+                Rajepur, Bheera,
+                Azamgarh, Uttar Pradesh
+                <br>
+                PIN: 276301
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GOOGLE MAPS -->
+
+<section class="location">
+
+    <h2 class="heading">Find Our Farm</h2>
+
+    <p>
+        Visit RAI DAIRY FARM at Rajepur, Bheera,
+        Azamgarh, Uttar Pradesh.
+    </p>
+
+    <a
+    href="https://maps.app.goo.gl/9ZmSagswSu2wWnhJA"
+    target="_blank"
+    class="btn">
+
+        📍 Get Directions
+
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>🐄 RAI DAIRY FARM</h2>
+
+    <p>
+        Farm Fresh Milk | Pure Desi Ghee |
+        Fresh Paneer | Fresh Curd
+    </p>
+
+    <p>
+        Serving Since 2016
+    </p>
+
+    <p>
+        Owner: Ranjeet Rai
+    </p>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 RAI DAIRY FARM.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Made with ❤️ for Freshness and Quality
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a
+href="https://wa.me/919936910142"
+target="_blank"
+class="whatsapp">
+
+    💬 WhatsApp Us
+
+</a>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const phone = "919936910142";
+
+
+function order(product, price) {
+
+    let quantity = prompt(
+        "How much " + product + " would you like to order?"
+    );
+
+    if (quantity === null || quantity.trim() === "") {
+        return;
+    }
+
+    let message =
+        "Hello RAI DAIRY FARM!\n\n" +
+        "I want to order: " + product + "\n" +
+        "Price: " + price + "\n" +
+        "Quantity: " + quantity + "\n\n" +
+        "Please confirm my order.\n\n" +
+        "Thank you!";
+
+    let url =
+        "https://wa.me/" + phone +
+        "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+
+}
+
+</script>
+
+</body>
+</html>
+```
