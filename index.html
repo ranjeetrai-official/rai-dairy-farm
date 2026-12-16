@@ -205,12 +205,6 @@ nav a:hover {
     margin-top: 20px;
 }
 
-/* PRODUCTS */
-
-.products {
-    background: #ecfdf3;
-}
-
 .product-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -333,6 +327,22 @@ nav a:hover {
 .payment-box p {
     line-height: 2.2;
     font-size: 18px;
+}
+
+.payment-qr {
+    display: block;
+    width: 100%;
+    max-width: 330px;
+    height: auto;
+    margin: 22px auto 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+.payment-note {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    color: #647568;
+    margin-top: 12px;
 }
 
 /* CONTACT */
@@ -510,13 +520,51 @@ footer p {
     }
 
     .product-container {
-        grid-template-columns: 1fr;
-        gap: 18px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
     }
 
     .card {
         width: 100%;
-        padding: 25px 18px;
+        min-width: 0;
+        padding: 14px 7px;
+        border-radius: 13px;
+    }
+
+    .product-icon {
+        font-size: 34px;
+        margin-bottom: 8px;
+    }
+
+    .card h3 {
+        font-size: 15px;
+        margin-bottom: 6px;
+    }
+
+    .card p {
+        font-size: 11px;
+        margin-bottom: 7px;
+    }
+
+    .price {
+        font-size: 15px;
+        margin: 10px 0;
+    }
+
+    .card .btn {
+        font-size: 11px;
+        padding: 9px 7px;
+        margin: 4px 0;
+        width: 100%;
+    }
+
+    .cart-box {
+        padding: 15px 10px;
+    }
+
+    .cart-item {
+        font-size: 12px;
+        flex-wrap: wrap;
     }
 
     .features,
@@ -546,8 +594,48 @@ footer p {
     footer {
         padding: 35px 6%;
     }
+
+    .cart-item > span {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+}
+/* SHOPPING CART */
+.cart-box {
+    background: white;
+    max-width: 750px;
+    margin: 45px auto 0;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
 }
 
+.cart-box h2 {
+    color: #14532d;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-item button {
+    padding: 5px 10px;
+    margin: 2px;
+    cursor: pointer;
+}
+
+#cartTotal {
+    margin: 20px 0;
+    color: #14532d;
+    text-align: right;
+}
 </style>
 </head>
 
@@ -663,6 +751,7 @@ footer p {
 </section>
 
 
+
 <!-- PRODUCTS -->
 
 <section class="products" id="products">
@@ -675,95 +764,64 @@ footer p {
 
     <div class="product-container">
 
-
         <div class="card">
-
             <div class="product-icon">🥛</div>
-
             <h3>Cow Milk</h3>
-
             <p>Fresh Cow Milk</p>
-
             <div class="price">₹50 / Litre</div>
-
-            <button class="btn" onclick="order('Cow Milk', '₹50/Litre')">
-                Order Now
-            </button>
-
+            <button class="btn" onclick="addToCart('Cow Milk',50,'Litre')">Add to Cart</button>
         </div>
 
-
         <div class="card">
-
             <div class="product-icon">🥛</div>
-
             <h3>Buffalo Milk</h3>
-
             <p>Fresh Buffalo Milk</p>
-
             <div class="price">₹65 / Litre</div>
-
-            <button class="btn" onclick="order('Buffalo Milk', '₹65/Litre')">
-                Order Now
-            </button>
-
+            <button class="btn" onclick="addToCart('Buffalo Milk',65,'Litre')">Add to Cart</button>
         </div>
 
-
         <div class="card">
-
             <div class="product-icon">🧈</div>
-
             <h3>Desi Ghee</h3>
-
             <p>Pure Desi Ghee</p>
-
             <div class="price">₹1000 / Kg</div>
-
-            <button class="btn" onclick="order('Desi Ghee', '₹1000/Kg')">
-                Order Now
-            </button>
-
+            <button class="btn" onclick="addToCart('Desi Ghee',1000,'Kg')">Add to Cart</button>
         </div>
 
-
         <div class="card">
-
             <div class="product-icon">🧀</div>
-
             <h3>Fresh Paneer</h3>
-
             <p>Fresh Paneer</p>
-
             <div class="price">₹300 / Kg</div>
-
-            <button class="btn" onclick="order('Fresh Paneer', '₹300/Kg')">
-                Order Now
-            </button>
-
+            <button class="btn" onclick="addToCart('Fresh Paneer',300,'Kg')">Add to Cart</button>
         </div>
 
+        <div class="card">
+            <div class="product-icon">🥣</div>
+            <h3>Fresh Curd</h3>
+            <p>Fresh Dahi</p>
+            <div class="price">₹100 / Kg</div>
+            <button class="btn" onclick="addToCart('Fresh Curd',100,'Kg')">Add to Cart</button>
+        </div>
 
         <div class="card">
-
-            <div class="product-icon">🥣</div>
-
-            <h3>Fresh Curd</h3>
-
-            <p>Fresh Dahi</p>
-
-            <div class="price">₹100 / Kg</div>
-
-            <button class="btn" onclick="order('Fresh Curd', '₹100/Kg')">
-                Order Now
-            </button>
-
+            <div class="product-icon">🍥</div>
+            <h3>Kaccha Chhena</h3>
+            <p>Fresh Kaccha Chhena</p>
+            <div class="price">₹350 / Kg</div>
+            <button class="btn" onclick="addToCart('Kaccha Chhena',350,'Kg')">Add to Cart</button>
         </div>
 
     </div>
 
-</section>
+    <div class="cart-box" id="cart">
+        <h2>🛒 Your Shopping Cart</h2>
+        <div id="cartItems">Your cart is empty.</div>
+        <h3 id="cartTotal">Total: ₹0</h3>
+        <button class="btn" onclick="checkout()">ORDER ON WHATSAPP</button>
+    </div>
 
+</section>
 
 <!-- WHY CHOOSE US -->
 
@@ -871,6 +929,21 @@ footer p {
 
         <p>🟣 PhonePe Available</p>
 
+        <h3 style="color:#14532d;margin-top:24px;">Scan to Pay with PhonePe / UPI</h3>
+
+        <img
+            src="phonepe-qr.webp"
+            alt="RAI DAIRY FARM PhonePe UPI payment QR code"
+            class="payment-qr"
+            loading="lazy"
+        >
+
+        <p class="payment-note">
+            After making payment, please share the payment confirmation
+            with us on WhatsApp. Your order and payment will be confirmed
+            by the farm.
+        </p>
+
     </div>
 
 </section>
@@ -928,7 +1001,7 @@ footer p {
             <h3>WhatsApp</h3>
 
             <p>
-                <a href="https://wa.me/919936910142" target="_blank">
+                <a href="https://wa.me/919936910142" target="_blank" rel="noopener noreferrer">
                     Chat With Us
                 </a>
             </p>
@@ -1034,6 +1107,7 @@ footer p {
 <a
 href="https://wa.me/919936910142"
 target="_blank"
+rel="noopener noreferrer"
 class="whatsapp">
 
     💬 WhatsApp Us
@@ -1048,32 +1122,90 @@ class="whatsapp">
 const phone = "919936910142";
 
 
-function order(product, price) {
+let cart = [];
 
-    let quantity = prompt(
-        "How much " + product + " would you like to order?"
-    );
+function addToCart(name, price, unit) {
+    let item = cart.find(p => p.name === name);
 
-    if (quantity === null || quantity.trim() === "") {
+    if (item) {
+        item.quantity++;
+    } else {
+        cart.push({ name, price, unit, quantity: 1 });
+    }
+
+    updateCart();
+}
+
+function changeQuantity(name, amount) {
+    let item = cart.find(p => p.name === name);
+
+    if (!item) return;
+
+    item.quantity += amount;
+
+    if (item.quantity <= 0) {
+        cart = cart.filter(p => p.name !== name);
+    }
+
+    updateCart();
+}
+
+function updateCart() {
+    let container = document.getElementById("cartItems");
+    let total = 0;
+
+    if (cart.length === 0) {
+        container.innerHTML = "Your cart is empty.";
+    } else {
+        container.innerHTML = cart.map(item => {
+            let subtotal = item.price * item.quantity;
+            total += subtotal;
+
+            return `
+            <div class="cart-item">
+                <span>
+                    ${item.name}<br>
+                    ₹${item.price} / ${item.unit}
+                    × ${item.quantity}
+                    = ₹${subtotal}
+                </span>
+
+                <span>
+                    <button onclick="changeQuantity('${item.name}',-1)">−</button>
+                    ${item.quantity}
+                    <button onclick="changeQuantity('${item.name}',1)">+</button>
+                </span>
+            </div>`;
+        }).join("");
+    }
+
+    document.getElementById("cartTotal").innerText = "Total: ₹" + total;
+}
+
+function checkout() {
+    if (cart.length === 0) {
+        alert("Please add products to your cart first!");
         return;
     }
 
-    let message =
-        "Hello RAI DAIRY FARM!\n\n" +
-        "I want to order: " + product + "\n" +
-        "Price: " + price + "\n" +
-        "Quantity: " + quantity + "\n\n" +
-        "Please confirm my order.\n\n" +
-        "Thank you!";
+    let total = 0;
+    let message = "Hello RAI DAIRY FARM! I want to place an order:\n\n";
 
-    let url =
-        "https://wa.me/" + phone +
-        "?text=" + encodeURIComponent(message);
+    cart.forEach(item => {
+        let subtotal = item.price * item.quantity;
+        total += subtotal;
 
-    window.open(url, "_blank");
+        message += item.name + "\n" +
+            "Quantity: " + item.quantity + " " + item.unit + "\n" +
+            "Price: ₹" + subtotal + "\n\n";
+    });
 
+    message += "TOTAL: ₹" + total +
+        "\n\nPlease confirm my order. Thank you!";
+
+    window.location.href =
+        "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
 }
-
 </script>
 
 </body>
