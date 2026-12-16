@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -431,45 +430,121 @@ footer p {
 
 /* MOBILE */
 
-@media(max-width: 700px) {
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
 
     header {
+        flex-direction: column;
         justify-content: center;
+        align-items: center;
         text-align: center;
+        padding: 15px 4%;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 23px;
     }
 
     nav {
+        width: 100%;
+        display: flex;
         justify-content: center;
-        gap: 13px;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px 13px;
     }
 
     nav a {
         font-size: 13px;
+        padding: 4px 0;
     }
 
     .hero {
-        min-height: 500px;
-        padding: 60px 7%;
+        min-height: auto;
+        padding: 65px 7%;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
     }
 
     .hero h1 {
-        font-size: 38px;
+        font-size: 34px;
+        line-height: 1.2;
     }
 
     .hero p {
         font-size: 16px;
+        line-height: 1.7;
     }
 
-    .heading {
-        font-size: 29px;
+    .badge {
+        font-size: 14px;
+        padding: 9px 15px;
     }
 
-    section {
-        padding: 60px 6%;
+    .btn {
+        padding: 13px 20px;
+        font-size: 14px;
+        margin: 8px 3px;
     }
 
     .btn-white {
-        margin: 15px 0 0;
+        margin: 8px 3px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+
+    .heading {
+        font-size: 28px;
+    }
+
+    .subheading {
+        font-size: 15px;
+        margin-bottom: 28px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 25px 18px;
+    }
+
+    .features,
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .about-box,
+    .payment-box,
+    .contact-box {
+        padding: 23px 17px;
+    }
+
+    .delivery-highlight {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .whatsapp {
+        right: 12px;
+        bottom: 15px;
+        padding: 13px 17px;
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 35px 6%;
     }
 }
 
@@ -1003,4 +1078,3 @@ function order(product, price) {
 
 </body>
 </html>
-```
